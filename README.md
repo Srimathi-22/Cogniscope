@@ -5,7 +5,7 @@
 
 ### AI-powered visual analysis & structured reasoning
 
-![Cogniscope Banner](your-banner-image-url)
+
 
 [![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
@@ -14,7 +14,7 @@
 
 **Upload any image. Get structured AI reasoning — instantly.**
 
-[🚀 Live Demo](#) • [📖 Docs](#) • [🐛 Report Bug](#)
+
 
 </div>
 
