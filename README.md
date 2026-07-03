@@ -70,19 +70,16 @@ npm run dev
 Open [http://localhost:3000](http://localhost:3000)
 
 ---
-
 ## 🧪 How It Works
-Upload Image
-↓
-Gemini AI analyzes
-↓
-┌─────────────────────────────────┐
-│  Observations   │  Assumptions  │
-│  Risks          │  Recommendations│
-└─────────────────────────────────┘
-↓
-Ask follow-up questions
----
+
+1. 📸 **Upload** any image
+2. 🤖 **Gemini AI** analyzes it deeply
+3. 📊 Get **structured breakdown:**
+   - 🔍 Observations — what's actually there
+   - 💭 Assumptions — what's being inferred
+   - ⚠️ Risks — what could go wrong
+   - 💡 Recommendations — what to do next
+4. 💬 **Ask follow-up questions** — no re-upload needed!
 
 ## 🔮 Roadmap
 
